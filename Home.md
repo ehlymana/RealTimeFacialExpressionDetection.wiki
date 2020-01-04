@@ -24,7 +24,7 @@ The labels for each video are located in separate CSV files. This data is extrac
 
 ### Extracting landmarks
 
-In order to extract the facial landmark points (68 different locations on the image), the `dlib´package is used, as well as the *shape_predictor_68_face_landmarks* shape predictor that can be downloaded from the [**TensorFace** GitHub page] (https://github.com/AKSHAYUBHAT/TensorFace/blob/master/openface/models/dlib/shape_predictor_68_face_landmarks.dat). The facial landmark points are written to a CSV file, from which they can be easily extracted and fed to the neural network as the expected input.
+In order to extract the facial landmark points (68 different locations on the image), the `dlib´package is used, as well as the *shape_predictor_68_face_landmarks* shape predictor that can be downloaded from the ([**TensorFace** GitHub page](https://github.com/AKSHAYUBHAT/TensorFace/blob/master/openface/models/dlib/shape_predictor_68_face_landmarks.dat)). The facial landmark points are written to a CSV file, from which they can be easily extracted and fed to the neural network as the expected input.
 
 ## Defining and training the neural network
 
